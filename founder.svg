@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs><radialGradient id="g" cx="30%" cy="25%" r="90%"><stop offset="0" stop-color="#2A6656"/><stop offset=".55" stop-color="#164A40"/><stop offset="1" stop-color="#0A2823"/></radialGradient>
+<radialGradient id="w" cx="72%" cy="70%" r="35%"><stop offset="0" stop-color="#C79A45" stop-opacity=".28"/><stop offset="1" stop-color="#C79A45" stop-opacity="0"/></radialGradient></defs>
+<rect width="100%" height="100%" fill="url(#g)"/><rect width="100%" height="100%" fill="url(#w)"/>
+<text x="72" y="89" fill="#A9BDB7" fill-opacity=".75" font-family="Arial, sans-serif" font-size="30">The founder behind the bar</text>
+<text x="72" y="127.5" fill="#C79A45" fill-opacity=".7" font-family="Arial, sans-serif" font-size="23">Photo placeholder · founder</text>
+<line x1="72" y1="145" x2="360" y2="145" stroke="#C79A45" stroke-opacity=".45" stroke-width="2"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280">
+<defs><radialGradient id="g" cx="30%" cy="25%" r="90%"><stop offset="0" stop-color="#2A6656"/><stop offset=".55" stop-color="#164A40"/><stop offset="1" stop-color="#0A2823"/></radialGradient>
+<radialGradient id="w" cx="72%" cy="70%" r="35%"><stop offset="0" stop-color="#C79A45" stop-opacity=".28"/><stop offset="1" stop-color="#C79A45" stop-opacity="0"/></radialGradient></defs>
+<rect width="100%" height="100%" fill="url(#g)"/><rect width="100%" height="100%" fill="url(#w)"/>
+<text x="43.199999999999996" y="104.8" fill="#A9BDB7" fill-opacity=".75" font-family="Arial, sans-serif" font-size="24">Reel: bar setup time-lapse</text>
+<text x="43.199999999999996" y="135.6" fill="#C79A45" fill-opacity=".7" font-family="Arial, sans-serif" font-size="18">Photo placeholder · reel</text>
+<line x1="43.199999999999996" y1="149.6" x2="216" y2="149.6" stroke="#C79A45" stroke-opacity=".45" stroke-width="2"/>
+</svg>
